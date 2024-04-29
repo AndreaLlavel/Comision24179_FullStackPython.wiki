@@ -4,8 +4,14 @@ Fabrizio Andreoli.
 Gonzalo Cristaldo.
 
 En principio cree un repositorio, para nuestro proyecto. 
+
+
+
+
+
 En nuestro proyecto vendemos cursos de programación y afines.
 Muestra de Git Bash, carpeta local:
 
+![Captura de pantalla (327)](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/c18097d9-c59d-4259-aa40-7c92f3c9d40b)
 
-![image](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/a4d27da3-bf89-4f01-97ec-bb547e03ca2d)
+
