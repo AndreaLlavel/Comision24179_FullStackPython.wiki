@@ -17,7 +17,8 @@ Muestra de Git Bash, carpeta local:
 
 Nuestro Proyecto se llama Episteme:
 
-![image](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/35eb41ba-d17a-4734-a057-289346274165)
+![Captura de pantalla (329)](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/b2ed7849-7c83-49b4-b185-4e335d865050)
+
 
 
 
