@@ -7,4 +7,5 @@ En principio cree un repositorio, para nuestro proyecto.
 En nuestro proyecto vendemos cursos de programación y afines.
 Muestra de Git Bash, carpeta local:
 
-![image](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/b34a94d0-a580-4c55-b736-ab94680c9927)
+
+![image](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/a4d27da3-bf89-4f01-97ec-bb547e03ca2d)
