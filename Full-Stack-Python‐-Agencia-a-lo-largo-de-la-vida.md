@@ -5,6 +5,7 @@ Gonzalo Cristaldo.
 
 En principio cree un repositorio, para nuestro proyecto. 
 
+![Captura de pantalla (328)](https://github.com/AndreaLlavel/Comision24179_FullStackPython/assets/112596102/48b023a3-db18-43ea-8b7e-dc1f11b9545b)
 
 
 
